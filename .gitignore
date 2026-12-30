@@ -1,0 +1,18 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Runtime data (orders and any local state)
+orders.json
+orders.json.tmp
+products.json.tmp
+cash_clients.json
+*.tmp
